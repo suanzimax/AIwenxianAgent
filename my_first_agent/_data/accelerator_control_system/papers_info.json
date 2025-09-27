@@ -1,0 +1,114 @@
+{
+  "2401.02291v1": {
+    "title": "Introduction and Status of Fermilab's ACORN Project",
+    "authors": [
+      "D. Finstrom",
+      "E. Gottschalk"
+    ],
+    "summary": "Modernizing the Fermilab accelerator control system is essential to future\noperations of the laboratory's accelerator complex. The existing control system\nhas evolved over four decades and uses hardware that is no longer available and\nsoftware that uses obsolete frameworks. The Accelerator Controls Operations\nResearch Network (ACORN) Project will modernize the control system and replace\nend-of-life power supplies to enable future accelerator complex operations with\nmegawatt particle beams. An overview of the ACORN Project and a summary of\nrecent research and development activities will be presented.",
+    "pdf_url": "http://arxiv.org/pdf/2401.02291v1",
+    "published": "2024-01-04"
+  },
+  "2210.00770v1": {
+    "title": "Accelerate Reinforcement Learning with PID Controllers in the Pendulum Simulations",
+    "authors": [
+      "Liping Bai"
+    ],
+    "summary": "We propose a Proportional Integral Derivative (PID) controller-based coaching\nscheme to expedite reinforcement learning (RL).",
+    "pdf_url": "http://arxiv.org/pdf/2210.00770v1",
+    "published": "2022-10-03"
+  },
+  "1610.06151v1": {
+    "title": "Neural Networks for Modeling and Control of Particle Accelerators",
+    "authors": [
+      "A. L. Edelen",
+      "S. G. Biedron",
+      "B. E. Chase",
+      "D. Edstrom",
+      "S. V. Milton",
+      "P. Stabile"
+    ],
+    "summary": "We describe some of the challenges of particle accelerator control, highlight\nrecent advances in neural network techniques, discuss some promising avenues\nfor incorporating neural networks into particle accelerator control systems,\nand describe a neural network-based control system that is being developed for\nresonance control of an RF electron gun at the Fermilab Accelerator Science and\nTechnology (FAST) facility, including initial experimental results from a\nbenchmark controller.",
+    "pdf_url": "http://arxiv.org/pdf/1610.06151v1",
+    "published": "2016-10-19"
+  },
+  "1710.06578v2": {
+    "title": "Acceleration of Gradient-based Path Integral Method for Efficient Optimal and Inverse Optimal Control",
+    "authors": [
+      "Masashi Okada",
+      "Tadahiro Taniguchi"
+    ],
+    "summary": "This paper deals with a new accelerated path integral method, which\niteratively searches optimal controls with a small number of iterations. This\nstudy is based on the recent observations that a path integral method for\nreinforcement learning can be interpreted as gradient descent. This observation\nalso applies to an iterative path integral method for optimal control, which\nsets a convincing argument for utilizing various optimization methods for\ngradient descent, such as momentum-based acceleration, step-size adaptation and\ntheir combination. We introduce these types of methods to the path integral and\ndemonstrate that momentum-based methods, like Nesterov Accelerated Gradient and\nAdam, can significantly improve the convergence rate to search for optimal\ncontrols in simulated control systems. We also demonstrate that the accelerated\npath integral could improve the performance on model predictive control for\nvarious vehicle navigation tasks. Finally, we represent this accelerated path\nintegral method as a recurrent network, which is the accelerated version of the\npreviously proposed path integral networks (PI-Net). We can train the\naccelerated PI-Net more efficiently for inverse optimal control with less RAM\nthan the original PI-Net.",
+    "pdf_url": "http://arxiv.org/pdf/1710.06578v2",
+    "published": "2017-10-18"
+  },
+  "1905.08314v2": {
+    "title": "Longitudinal Dynamic versus Kinematic Models for Car-Following Control Using Deep Reinforcement Learning",
+    "authors": [
+      "Yuan Lin",
+      "John McPhee",
+      "Nasser L. Azad"
+    ],
+    "summary": "The majority of current studies on autonomous vehicle control via deep\nreinforcement learning (DRL) utilize point-mass kinematic models, neglecting\nvehicle dynamics which includes acceleration delay and acceleration command\ndynamics. The acceleration delay, which results from sensing and actuation\ndelays, results in delayed execution of the control inputs. The acceleration\ncommand dynamics dictates that the actual vehicle acceleration does not rise up\nto the desired command acceleration instantaneously due to dynamics. In this\nwork, we investigate the feasibility of applying DRL controllers trained using\nvehicle kinematic models to more realistic driving control with vehicle\ndynamics. We consider a particular longitudinal car-following control, i.e.,\nAdaptive Cruise Control (ACC), problem solved via DRL using a point-mass\nkinematic model. When such a controller is applied to car following with\nvehicle dynamics, we observe significantly degraded car-following performance.\nTherefore, we redesign the DRL framework to accommodate the acceleration delay\nand acceleration command dynamics by adding the delayed control inputs and the\nactual vehicle acceleration to the reinforcement learning environment state,\nrespectively. The training results show that the redesigned DRL controller\nresults in near-optimal control performance of car following with vehicle\ndynamics considered when compared with dynamic programming solutions.",
+    "pdf_url": "http://arxiv.org/pdf/1905.08314v2",
+    "published": "2019-05-07"
+  },
+  "2008.03903v2": {
+    "title": "Online Optimization of Switched LTI Systems Using Continuous-Time and Hybrid Accelerated Gradient Flows",
+    "authors": [
+      "Gianluca Bianchin",
+      "Jorge I. Poveda",
+      "Emiliano Dall'Anese"
+    ],
+    "summary": "This paper studies the design of feedback controllers to steer a switching\nlinear time-invariant dynamical system towards the solution trajectory of a\ntime-varying convex optimization problem. We propose two types of controllers:\n(i) a continuous controller inspired by the online gradient descent method, and\n(ii) a hybrid controller that can be interpreted as an online version of\nNesterov's accelerated gradient method with restarts of the state variables. By\ndesign, the controllers continuously steer the system towards the time-varying\noptimizer without requiring knowledge of exogenous disturbances affecting the\nsystem. For cost functions that are smooth and satisfy the Polyak-\\L ojasiewicz\ninequality, we demonstrate that the online gradient-flow controller ensures\nuniform global exponential stability when the time scales of the system and\ncontroller are sufficiently separated and the switching signal of the system\nvaries slowly on average. For cost functions that are strongly convex, we show\nthat the hybrid accelerated controller outperforms the continuous gradient\ndescent method. When the cost function is not strongly convex, we show that the\nthe hybrid accelerated method guarantees global practical asymptotic stability.",
+    "pdf_url": "http://arxiv.org/pdf/2008.03903v2",
+    "published": "2020-08-10"
+  },
+  "1808.01936v1": {
+    "title": "Hopfield Network based Control and Diagnostics System for Accelerators",
+    "authors": [
+      "N. Joshi",
+      "O. Meusel",
+      "H. Podlech"
+    ],
+    "summary": "A recurrent artificial neural network known as Hopfield network is used for\npattern storage. Here we have applied this associative memory type network for\npattern recognition for predictive controls and diagnostics in accelerator\nbased systems. This system will be usefull for control systems and data\nacquisition system based on artificial intelligence at accelerator facilities.\nIn this publication we have discussed the role of Hopfield network as pattern\nrecognition and auto encoder for denoising the images of ion beams obtained\nusing CCD based optical systems.",
+    "pdf_url": "http://arxiv.org/pdf/1808.01936v1",
+    "published": "2018-07-30"
+  },
+  "2405.08590v1": {
+    "title": "Accelerated Alternating Direction Method of Multipliers Gradient Tracking for Distributed Optimization",
+    "authors": [
+      "Eduardo Sebastián",
+      "Mauro Franceschelli",
+      "Andrea Gasparri",
+      "Eduardo Montijano",
+      "Carlos Sagüés"
+    ],
+    "summary": "This paper presents a novel accelerated distributed algorithm for\nunconstrained consensus optimization over static undirected networks. The\nproposed algorithm combines the benefits of acceleration from momentum, the\nrobustness of the alternating direction method of multipliers, and the\ncomputational efficiency of gradient tracking to surpass existing\nstate-of-the-art methods in convergence speed, while preserving their\ncomputational and communication cost. First, we prove that, by applying\nmomentum on the average dynamic consensus protocol over the estimates and\ngradient, we can study the algorithm as an interconnection of two singularly\nperturbed systems: the outer system connects the consensus variables and the\noptimization variables, and the inner system connects the estimates of the\noptimum and the auxiliary optimization variables. Next, we prove that, by\nadding momentum to the auxiliary dynamics, our algorithm always achieves faster\nconvergence than the achievable linear convergence rate for the non-accelerated\nalternating direction method of multipliers gradient tracking algorithm case.\nThrough simulations, we numerically show that our accelerated algorithm\nsurpasses the existing accelerated and non-accelerated distributed consensus\nfirst-order optimization protocols in convergence speed.",
+    "pdf_url": "http://arxiv.org/pdf/2405.08590v1",
+    "published": "2024-05-14"
+  },
+  "1908.05007v1": {
+    "title": "Robust Translational Force Control of Multi-Rotor UAV for Precise Acceleration Tracking",
+    "authors": [
+      "Seung Jae Lee",
+      "Seung Hyun Kim",
+      "H. Jin Kim"
+    ],
+    "summary": "In this paper, we introduce a translational force control method with\ndisturbance observer (DOB)-based force disturbance cancellation for precise\nthree-dimensional acceleration control of a multi-rotor UAV. The acceleration\ncontrol of the multi-rotor requires conversion of the desired acceleration\nsignal to the desired roll, pitch, and total thrust. But because the attitude\ndynamics and the thrust dynamics are different, simple kinematic signal\nconversion without consideration of those difference can cause serious\nperformance degradation in acceleration tracking. Unlike most existing\ntranslational force control techniques that are based on such simple inversion,\nour new method allows controlling the acceleration of the multi-rotor more\nprecisely by considering the dynamics of the multi-rotor during the kinematic\ninversion. By combining the DOB with the translational force system that\nincludes the improved conversion technique, we achieve robustness with respect\nto the external force disturbances that hinders the accurate acceleration\ncontrol. mu-analysis is performed to ensure the robust stability of the overall\nclosed-loop system, considering the combined effect of various possible model\nuncertainties. Both simulation and experiment are conducted to validate the\nproposed technique, which confirms the satisfactory performance to track the\ndesired acceleration of the multi-rotor.",
+    "pdf_url": "http://arxiv.org/pdf/1908.05007v1",
+    "published": "2019-08-14"
+  },
+  "2404.06452v1": {
+    "title": "PAAM: A Framework for Coordinated and Priority-Driven Accelerator Management in ROS 2",
+    "authors": [
+      "Daniel Enright",
+      "Yecheng Xiang",
+      "Hyunjong Choi",
+      "Hyoseung Kim"
+    ],
+    "summary": "This paper proposes a Priority-driven Accelerator Access Management (PAAM)\nframework for multi-process robotic applications built on top of the Robot\nOperating System (ROS) 2 middleware platform. The framework addresses the issue\nof predictable execution of time- and safety-critical callback chains that\nrequire hardware accelerators such as GPUs and TPUs. PAAM provides a standalone\nROS executor that acts as an accelerator resource server, arbitrating\naccelerator access requests from all other callbacks at the application layer.\nThis approach enables coordinated and priority-driven accelerator access\nmanagement in multi-process robotic systems. The framework design is directly\napplicable to all types of accelerators and enables granular control over how\nspecific chains access accelerators, making it possible to achieve predictable\nreal-time support for accelerators used by safety-critical callback chains\nwithout making changes to underlying accelerator device drivers. The paper\nshows that PAAM also offers a theoretical analysis that can upper bound the\nworst-case response time of safety-critical callback chains that necessitate\naccelerator access. This paper also demonstrates that complex robotic systems\nwith extensive accelerator usage that are integrated with PAAM may achieve up\nto a 91\\% reduction in end-to-end response time of their critical callback\nchains.",
+    "pdf_url": "http://arxiv.org/pdf/2404.06452v1",
+    "published": "2024-04-09"
+  }
+}

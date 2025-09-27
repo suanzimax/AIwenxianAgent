@@ -1,0 +1,178 @@
+{
+  "2504.03793v1": {
+    "title": "Outlook Towards Deployable Continual Learning for Particle Accelerators",
+    "authors": [
+      "Kishansingh Rajput",
+      "Sen Lin",
+      "Auralee Edelen",
+      "Willem Blokland",
+      "Malachi Schram"
+    ],
+    "summary": "Particle Accelerators are high power complex machines. To ensure\nuninterrupted operation of these machines, thousands of pieces of equipment\nneed to be synchronized, which requires addressing many challenges including\ndesign, optimization and control, anomaly detection and machine protection.\nWith recent advancements, Machine Learning (ML) holds promise to assist in more\nadvance prognostics, optimization, and control. While ML based solutions have\nbeen developed for several applications in particle accelerators, only few have\nreached deployment and even fewer to long term usage, due to particle\naccelerator data distribution drifts caused by changes in both measurable and\nnon-measurable parameters. In this paper, we identify some of the key areas\nwithin particle accelerators where continual learning can allow maintenance of\nML model performance with distribution drifts. Particularly, we first discuss\nexisting applications of ML in particle accelerators, and their limitations due\nto distribution drift. Next, we review existing continual learning techniques\nand investigate their potential applications to address data distribution\ndrifts in accelerators. By identifying the opportunities and challenges in\napplying continual learning, this paper seeks to open up the new field and\ninspire more research efforts towards deployable continual learning for\nparticle accelerators.",
+    "pdf_url": "http://arxiv.org/pdf/2504.03793v1",
+    "published": "2025-04-04"
+  },
+  "2405.08888v1": {
+    "title": "Large Language Models for Human-Machine Collaborative Particle Accelerator Tuning through Natural Language",
+    "authors": [
+      "Jan Kaiser",
+      "Annika Eichler",
+      "Anne Lauscher"
+    ],
+    "summary": "Autonomous tuning of particle accelerators is an active and challenging field\nof research with the goal of enabling novel accelerator technologies\ncutting-edge high-impact applications, such as physics discovery, cancer\nresearch and material sciences. A key challenge with autonomous accelerator\ntuning remains that the most capable algorithms require an expert in\noptimisation, machine learning or a similar field to implement the algorithm\nfor every new tuning task. In this work, we propose the use of large language\nmodels (LLMs) to tune particle accelerators. We demonstrate on a\nproof-of-principle example the ability of LLMs to successfully and autonomously\ntune a particle accelerator subsystem based on nothing more than a natural\nlanguage prompt from the operator, and compare the performance of our LLM-based\nsolution to state-of-the-art optimisation algorithms, such as Bayesian\noptimisation (BO) and reinforcement learning-trained optimisation (RLO). In\ndoing so, we also show how LLMs can perform numerical optimisation of a highly\nnon-linear real-world objective function. Ultimately, this work represents yet\nanother complex task that LLMs are capable of solving and promises to help\naccelerate the deployment of autonomous tuning algorithms to the day-to-day\noperations of particle accelerators.",
+    "pdf_url": "http://arxiv.org/pdf/2405.08888v1",
+    "published": "2024-05-14"
+  },
+  "2403.13858v1": {
+    "title": "A conditional latent autoregressive recurrent model for generation and forecasting of beam dynamics in particle accelerators",
+    "authors": [
+      "Mahindra Rautela",
+      "Alan Williams",
+      "Alexander Scheinker"
+    ],
+    "summary": "Particle accelerators are complex systems that focus, guide, and accelerate\nintense charged particle beams to high energy. Beam diagnostics present a\nchallenging problem due to limited non-destructive measurements,\ncomputationally demanding simulations, and inherent uncertainties in the\nsystem. We propose a two-step unsupervised deep learning framework named as\nConditional Latent Autoregressive Recurrent Model (CLARM) for learning the\nspatiotemporal dynamics of charged particles in accelerators. CLARM consists of\na Conditional Variational Autoencoder (CVAE) transforming six-dimensional phase\nspace into a lower-dimensional latent distribution and a Long Short-Term Memory\n(LSTM) network capturing temporal dynamics in an autoregressive manner. The\nCLARM can generate projections at various accelerator modules by sampling and\ndecoding the latent space representation. The model also forecasts future\nstates (downstream locations) of charged particles from past states (upstream\nlocations). The results demonstrate that the generative and forecasting ability\nof the proposed approach is promising when tested against a variety of\nevaluation metrics.",
+    "pdf_url": "http://arxiv.org/pdf/2403.13858v1",
+    "published": "2024-03-19"
+  },
+  "2309.14502v1": {
+    "title": "Uncertainty Aware Deep Learning for Particle Accelerators",
+    "authors": [
+      "Kishansingh Rajput",
+      "Malachi Schram",
+      "Karthik Somayaji"
+    ],
+    "summary": "Standard deep learning models for classification and regression applications\nare ideal for capturing complex system dynamics. However, their predictions can\nbe arbitrarily inaccurate when the input samples are not similar to the\ntraining data. Implementation of distance aware uncertainty estimation can be\nused to detect these scenarios and provide a level of confidence associated\nwith their predictions. In this paper, we present results from using Deep\nGaussian Process Approximation (DGPA) methods for errant beam prediction at\nSpallation Neutron Source (SNS) accelerator (classification) and we provide an\nuncertainty aware surrogate model for the Fermi National Accelerator Lab (FNAL)\nBooster Accelerator Complex (regression).",
+    "pdf_url": "http://arxiv.org/pdf/2309.14502v1",
+    "published": "2023-09-25"
+  },
+  "2402.17248v2": {
+    "title": "Synthesizing Particle-in-Cell Simulations Through Learning and GPU Computing for Hybrid Particle Accelerator Beamlines",
+    "authors": [
+      "Ryan T. Sandberg",
+      "Remi Lehe",
+      "Chad E. Mitchell",
+      "Marco Garten",
+      "Andrew Myers",
+      "Ji Qiang",
+      "Jean-Luc Vay",
+      "Axel Huebl"
+    ],
+    "summary": "Particle accelerator modeling is an important field of research and\ndevelopment, essential to investigating, designing and operating some of the\nmost complex scientific devices ever built. Kinetic simulations of\nrelativistic, charged particle beams and advanced plasma accelerator elements\nare often performed with high-fidelity particle-in-cell simulations, some of\nwhich fill the largest GPU supercomputers. Start-to-end modeling of a particle\naccelerator includes many elements and it is desirable to integrate and model\nadvanced accelerator elements fast, in effective models. Traditionally,\nanalytical and reduced-physics models fill this role. The vast data from\nhigh-fidelity simulations and power of GPU-accelerated computation open a new\nopportunity to complement traditional modeling without approximations:\nsurrogate modeling through machine learning. In this paper, we implement,\npresent and benchmark such a data-driven workflow, synthesising a fully\nGPU-accelerated, conventional-surrogate simulation for hybrid particle\naccelerator beamlines.",
+    "pdf_url": "http://arxiv.org/pdf/2402.17248v2",
+    "published": "2024-02-27"
+  },
+  "2312.10040v2": {
+    "title": "Robust Errant Beam Prognostics with Conditional Modeling for Particle Accelerators",
+    "authors": [
+      "Kishansingh Rajput",
+      "Malachi Schram",
+      "Willem Blokland",
+      "Yasir Alanazi",
+      "Pradeep Ramuhalli",
+      "Alexander Zhukov",
+      "Charles Peters",
+      "Ricardo Vilalta"
+    ],
+    "summary": "Particle accelerators are complex and comprise thousands of components, with\nmany pieces of equipment running at their peak power. Consequently, particle\naccelerators can fault and abort operations for numerous reasons. These faults\nimpact the availability of particle accelerators during scheduled run-time and\nhamper the efficiency and the overall science output. To avoid these faults, we\napply anomaly detection techniques to predict any unusual behavior and perform\npreemptive actions to improve the total availability of particle accelerators.\nSemi-supervised Machine Learning (ML) based anomaly detection approaches such\nas autoencoders and variational autoencoders are often used for such tasks.\nHowever, supervised ML techniques such as Siamese Neural Network (SNN) models\ncan outperform unsupervised or semi-supervised approaches for anomaly detection\nby leveraging the label information. One of the challenges specific to anomaly\ndetection for particle accelerators is the data's variability due to system\nconfiguration changes. To address this challenge, we employ Conditional Siamese\nNeural Network (CSNN) models and Conditional Variational Auto Encoder (CVAE)\nmodels to predict errant beam pulses at the Spallation Neutron Source (SNS)\nunder different system configuration conditions and compare their performance.\nWe demonstrate that CSNN outperforms CVAE in our application.",
+    "pdf_url": "http://arxiv.org/pdf/2312.10040v2",
+    "published": "2023-11-22"
+  },
+  "2401.05815v1": {
+    "title": "Cheetah: Bridging the Gap Between Machine Learning and Particle Accelerator Physics with High-Speed, Differentiable Simulations",
+    "authors": [
+      "Jan Kaiser",
+      "Chenran Xu",
+      "Annika Eichler",
+      "Andrea Santamaria Garcia"
+    ],
+    "summary": "Machine learning has emerged as a powerful solution to the modern challenges\nin accelerator physics. However, the limited availability of beam time, the\ncomputational cost of simulations, and the high-dimensionality of optimisation\nproblems pose significant challenges in generating the required data for\ntraining state-of-the-art machine learning models. In this work, we introduce\nCheetah, a PyTorch-based high-speed differentiable linear-beam dynamics code.\nCheetah enables the fast collection of large data sets by reducing computation\ntimes by multiple orders of magnitude and facilitates efficient gradient-based\noptimisation for accelerator tuning and system identification. This positions\nCheetah as a user-friendly, readily extensible tool that integrates seamlessly\nwith widely adopted machine learning tools. We showcase the utility of Cheetah\nthrough five examples, including reinforcement learning training,\ngradient-based beamline tuning, gradient-based system identification,\nphysics-informed Bayesian optimisation priors, and modular neural network\nsurrogate modelling of space charge effects. The use of such a high-speed\ndifferentiable simulation code will simplify the development of machine\nlearning-based methods for particle accelerators and fast-track their\nintegration into everyday operations of accelerator facilities.",
+    "pdf_url": "http://arxiv.org/pdf/2401.05815v1",
+    "published": "2024-01-11"
+  },
+  "2409.03931v1": {
+    "title": "Machine Learning for Reducing Noise in RF Control Signals at Industrial Accelerators",
+    "authors": [
+      "M. Henderson",
+      "J. P. Edelen",
+      "J. Einstein-Curtis",
+      "C. C. Hall",
+      "J. A. Diaz Cruz",
+      "A. L. Edelen"
+    ],
+    "summary": "Industrial particle accelerators typically operate in dirtier environments\nthan research accelerators, leading to increased noise in RF and electronic\nsystems. Furthermore, given that industrial accelerators are mass produced,\nless attention is given to optimizing the performance of individual systems. As\na result, industrial accelerators tend to underperform their own hardware\ncapabilities. Improving signal processing for these machines will improve cost\nand time margins for deployment, helping to meet the growing demand for\naccelerators for medical sterilization, food irradiation, cancer treatment, and\nimaging. Our work focuses on using machine learning techniques to reduce noise\nin RF signals used for pulse-to-pulse feedback in industrial accelerators. Here\nwe review our algorithms and observed results for simulated RF systems, and\ndiscuss next steps with the ultimate goal of deployment on industrial systems.",
+    "pdf_url": "http://arxiv.org/pdf/2409.03931v1",
+    "published": "2024-09-05"
+  },
+  "2402.15125v1": {
+    "title": "Accelerating Convergence of Stein Variational Gradient Descent via Deep Unfolding",
+    "authors": [
+      "Yuya Kawamura",
+      "Satoshi Takabe"
+    ],
+    "summary": "Stein variational gradient descent (SVGD) is a prominent particle-based\nvariational inference method used for sampling a target distribution. SVGD has\nattracted interest for application in machine-learning techniques such as\nBayesian inference. In this paper, we propose novel trainable algorithms that\nincorporate a deep-learning technique called deep unfolding,into SVGD. This\napproach facilitates the learning of the internal parameters of SVGD, thereby\naccelerating its convergence speed. To evaluate the proposed trainable SVGD\nalgorithms, we conducted numerical simulations of three tasks: sampling a\none-dimensional Gaussian mixture, performing Bayesian logistic regression, and\nlearning Bayesian neural networks. The results show that our proposed\nalgorithms exhibit faster convergence than the conventional variants of SVGD.",
+    "pdf_url": "http://arxiv.org/pdf/2402.15125v1",
+    "published": "2024-02-23"
+  },
+  "2209.10705v1": {
+    "title": "Review of Time Series Forecasting Methods and Their Applications to Particle Accelerators",
+    "authors": [
+      "Sichen Li",
+      "Andreas Adelmann"
+    ],
+    "summary": "Particle accelerators are complex facilities that produce large amounts of\nstructured data and have clear optimization goals as well as precisely defined\ncontrol requirements. As such they are naturally amenable to data-driven\nresearch methodologies. The data from sensors and monitors inside the\naccelerator form multivariate time series. With fast pre-emptive approaches\nbeing highly preferred in accelerator control and diagnostics, the application\nof data-driven time series forecasting methods is particularly promising.\n  This review formulates the time series forecasting problem and summarizes\nexisting models with applications in various scientific areas. Several current\nand future attempts in the field of particle accelerators are introduced. The\napplication of time series forecasting to particle accelerators has shown\nencouraging results and the promise for broader use, and existing problems such\nas data consistency and compatibility have started to be addressed.",
+    "pdf_url": "http://arxiv.org/pdf/2209.10705v1",
+    "published": "2022-09-21"
+  },
+  "2010.08141v2": {
+    "title": "Autonomous Control of a Particle Accelerator using Deep Reinforcement Learning",
+    "authors": [
+      "Xiaoying Pang",
+      "Sunil Thulasidasan",
+      "Larry Rybarcyk"
+    ],
+    "summary": "We describe an approach to learning optimal control policies for a large,\nlinear particle accelerator using deep reinforcement learning coupled with a\nhigh-fidelity physics engine. The framework consists of an AI controller that\nuses deep neural nets for state and action-space representation and learns\noptimal policies using reward signals that are provided by the physics\nsimulator. For this work, we only focus on controlling a small section of the\nentire accelerator. Nevertheless, initial results indicate that we can achieve\nbetter-than-human level performance in terms of particle beam current and\ndistribution. The ultimate goal of this line of work is to substantially reduce\nthe tuning time for such facilities by orders of magnitude, and achieve\nnear-autonomous control.",
+    "pdf_url": "http://arxiv.org/pdf/2010.08141v2",
+    "published": "2020-10-16"
+  },
+  "2211.09077v1": {
+    "title": "Applications of Differentiable Physics Simulations in Particle Accelerator Modeling",
+    "authors": [
+      "Ryan Roussel",
+      "Auralee Edelen"
+    ],
+    "summary": "Current physics models used to interpret experimental measurements of\nparticle beams require either simplifying assumptions to be made in order to\nensure analytical tractability, or black box optimization methods to perform\nmodel based inference. This reduces the quantity and quality of information\ngained from experimental measurements, in a system where measurements have a\nlimited availability. However differentiable physics modeling, combined with\nmachine learning techniques, can overcome these analysis limitations, enabling\naccurate, detailed model creation of physical accelerators. Here we examine two\napplications of differentiable modeling, first to characterize beam responses\nto accelerator elements exhibiting hysteretic behavior, and second to\ncharacterize beam distributions in high dimensional phase spaces.",
+    "pdf_url": "http://arxiv.org/pdf/2211.09077v1",
+    "published": "2022-11-16"
+  },
+  "2006.09913v1": {
+    "title": "Introduction to Machine Learning for Accelerator Physics",
+    "authors": [
+      "Daniel Ratner"
+    ],
+    "summary": "This pair of CAS lectures gives an introduction for accelerator physics\nstudents to the framework and terminology of machine learning (ML). We start by\nintroducing the language of ML through a simple example of linear regression,\nincluding a probabilistic perspective to introduce the concepts of maximum\nlikelihood estimation (MLE) and maximum a priori (MAP) estimation. We then\napply the concepts to examples of neural networks and logistic regression. Next\nwe introduce non-parametric models and the kernel method and give a brief\nintroduction to two other machine learning paradigms, unsupervised and\nreinforcement learning. Finally we close with example applications of ML at a\nfree-electron laser.",
+    "pdf_url": "http://arxiv.org/pdf/2006.09913v1",
+    "published": "2020-06-17"
+  },
+  "2506.03796v3": {
+    "title": "Geoff: The Generic Optimization Framework & Frontend for Particle Accelerator Controls",
+    "authors": [
+      "Penelope Madysa",
+      "Sabrina Appel",
+      "Verena Kain",
+      "Michael Schenk"
+    ],
+    "summary": "Geoff is a collection of Python packages that form a framework for automation\nof particle accelerator controls. With particle accelerator laboratories around\nthe world researching machine learning techniques to improve accelerator\nperformance and uptime, a multitude of approaches and algorithms have emerged.\nThe purpose of Geoff is to harmonize these approaches and to minimize friction\nwhen comparing or migrating between them. It provides standardized interfaces\nfor optimization problems, utility functions to speed up development, and a\nreference GUI application that ties everything together. Geoff is an\nopen-source library developed at CERN and maintained and updated in\ncollaboration between CERN and GSI as part of the EURO-LABS project. This paper\ngives an overview over Geoff's design, features, and current usage.",
+    "pdf_url": "http://arxiv.org/pdf/2506.03796v3",
+    "published": "2025-06-04"
+  },
+  "2502.18684v1": {
+    "title": "Adaptive conditional latent diffusion maps beam loss to 2D phase space projections",
+    "authors": [
+      "Alexander Scheinker",
+      "Alan Williams"
+    ],
+    "summary": "Beam loss (BLM) and beam current monitors (BCM) are ubiquitous at particle\naccelerator around the world. These simple devices provide non-invasive high\nlevel beam measurements, but give no insight into the detailed 6D\n(x,y,z,px,py,pz) beam phase space distributions or dynamics. We show that\ngenerative conditional latent diffusion models can learn intricate patterns to\nmap waveforms of tens of BLMs or BCMs along an accelerator to detailed 2D\nprojections of a charged particle beam's 6D phase space density. This\ntransformational method can be used at any particle accelerator to transform\nsimple non-invasive devices into detailed beam phase space diagnostics. We\ndemonstrate this concept via multi-particle simulations of the high intensity\nbeam in the kilometer-long LANSCE linear proton accelerator.",
+    "pdf_url": "http://arxiv.org/pdf/2502.18684v1",
+    "published": "2025-02-25"
+  }
+}

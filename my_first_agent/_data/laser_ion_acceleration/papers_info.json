@@ -1,0 +1,128 @@
+{
+  "1208.5201v1": {
+    "title": "Optimized laser pulse profile for efficient radiation pressure acceleration of ions",
+    "authors": [
+      "S. S. Bulanov",
+      "C. B. Schroeder",
+      "E. Esarey",
+      "W. P. Leemans"
+    ],
+    "summary": "The radiation pressure acceleration regime of laser ion acceleration requires\nhigh intensity laser pulses to function efficiently. Moreover the foil should\nbe opaque for incident radiation during the interaction to ensure maximum\nmomentum transfer from the pulse to the foil, which requires proper matching of\nthe target to the laser pulse. However, in the ultrarelativistic regime, this\nleads to large acceleration distances, over which the high laser intensity for\na Gaussian laser pulse must be maintained. It is shown that proper tailoring of\nthe laser pulse profile can significantly reduce the acceleration distance,\nleading to a compact laser ion accelerator, requiring less energy to operate.",
+    "pdf_url": "http://arxiv.org/pdf/1208.5201v1",
+    "published": "2012-08-26"
+  },
+  "2008.13349v1": {
+    "title": "An Overview of Researches on Laser Ion Acceleration Using Mixed Solid Target and Single Ion Target",
+    "authors": [
+      "Jiafei Lyu",
+      "Rui Yang",
+      "Yu Yang"
+    ],
+    "summary": "The essay gives an overview on researches in the field of laser ion\nacceleration, focusing on two types of targets. There are many types of targets\nwhile they can all be divided into targets that apply single ion or multiple\nions. Mixed solid targets are proven efficient in accelerating heavy ions and\ngenerate high-quality ion beams with energy divergence lower than 5%.\nTraditional methods like TNSA are mainly used to accelerate protons or heavy\nions and there are still many spaces for modification and improvement.\nApplications of laser-driven ion beams are wide in fields like detector\ntechnology, cancer therapy and so on, which is promising and necessary.",
+    "pdf_url": "http://arxiv.org/pdf/2008.13349v1",
+    "published": "2020-08-31"
+  },
+  "2411.06547v1": {
+    "title": "Effects of Laser Polarization on Target Focusing and Acceleration in a Laser-Ion Lens and Accelerator",
+    "authors": [
+      "Roopendra Singh Rajawat",
+      "Tianhong Wang",
+      "V. Khudik",
+      "G. Shvets"
+    ],
+    "summary": "We present the process of ion acceleration using ultra-thin foils irradiated\nby elliptically polarized, high-intensity laser pulses. Recently, efficient\ngeneration of monoenergetic ion beams was introduced using the concept of\nlaser-ion lensing and acceleration (LILA). LILA is an innovative technique\nwhere the target's radially varying thickness enables simultaneous acceleration\nand focusing of a proton beam. In this work, we extend the LILA framework to\nincorporate elliptically polarized (EP) laser pulses. While it's commonly\nassumed that EP lasers are unsuitable for radiation pressure acceleration (RPA)\ndue to excessive electron heating that compromises ion acceleration, our\nmultidimensional particle-in-cell simulations challenge this notion. We show\nthat, with proper optimization of the target's average thickness, EP laser\npulses can successfully drive the LILA mechanism. We also demonstrate that with\na non-uniform thickness target, even linearly polarized laser pulses can\nefficiently generate low-emittance focused ion beams, with the overall\nlaser-to-ions energy conversion comparable to those predicted for circularly\npolarized laser pulses.",
+    "pdf_url": "http://arxiv.org/pdf/2411.06547v1",
+    "published": "2024-11-10"
+  },
+  "1307.0281v1": {
+    "title": "Laser Ion Acceleration Toward Future Ion Beam Cancer Therapy - Numerical Simulation Sudy-",
+    "authors": [
+      "Shigeo Kawata",
+      "Takeshi Izumiyama",
+      "Toshihiro Nagashima",
+      "Masahiro Takano",
+      "Daisuke Barada",
+      "Qing Kong",
+      "Yan Jun Gu",
+      "Ping Xiao Wang",
+      "Yan Yun Ma",
+      "Wei Ming Wang"
+    ],
+    "summary": "Ion beam has been used in cancer treatment, and has a unique preferable\nfeature to deposit its main energy inside a human body so that cancer cell\ncould be killed by the ion beam. However, conventional ion accelerator tends to\nbe huge in its size and its cost. In this paper a future intense-laser ion\naccelerator is proposed to make the ion accelerator compact. An intense\nfemtosecond pulsed laser was employed to accelerate ions. The issues in the\nlaser ion accelerator include the energy efficiency from the laser to the ions,\nthe ion beam collimation, the ion energy spectrum control, the ion beam\nbunching and the ion particle energy control. In the study particle computer\nsimulations were performed to solve the issues, and each component was designed\nto control the ion beam quality. When an intense laser illuminates a target,\nelectrons in the target are accelerated and leave from the target; temporarily\na strong electric field is formed between the high-energy electrons and the\ntarget ions, and the target ions are accelerated. The energy efficiency from\nthe laser to ions was improved by using a solid target with a fine\nsub-wavelength structure or by a near-critical density gas plasma. The ion beam\ncollimation was realized by holes behind the solid target. The control of the\nion energy spectrum and the ion particle energy, and the ion beam bunching were\nsuccessfully realized by a multi-stage laser-target interaction. The present\nstudy proposed a novel concept for a future compact laser ion accelerator,\nbased on each component study required to control the ion beam quality and\nparameters.",
+    "pdf_url": "http://arxiv.org/pdf/1307.0281v1",
+    "published": "2013-07-01"
+  },
+  "1505.03921v1": {
+    "title": "Helium-3 and Helium-4 acceleration by high power laser pulses for hadron therapy",
+    "authors": [
+      "S. S. Bulanov",
+      "E. Esarey",
+      "C. B. Schroeder",
+      "W. P. Leemans",
+      "S. V. Bulanov",
+      "D. Margarone",
+      "G. Korn",
+      "T. Haberer"
+    ],
+    "summary": "The laser driven acceleration of ions is considered a promising candidate for\nan ion source for hadron therapy of oncological diseases. Though proton and\ncarbon ion sources are conventionally used for therapy, other light ions can\nalso be utilized. Whereas carbon ions require 400 MeV per nucleon to reach the\nsame penetration depth as 250 MeV protons, helium ions require only 250 MeV per\nnucleon, which is the lowest energy per nucleon among the light ions. This fact\nalong with the larger biological damage to cancer cells achieved by helium\nions, than that by protons, makes this species an interesting candidate for the\nlaser driven ion source. Two mechanisms (Magnetic Vortex Acceleration and\nhole-boring Radiation Pressure Acceleration) of PW-class laser driven ion\nacceleration from liquid and gaseous helium targets are studied with the goal\nof producing 250 MeV per nucleon helium ion beams that meet the hadron therapy\nrequirements. We show that He3 ions, having almost the same penetration depth\nas He4 with the same energy per nucleon, require less laser power to be\naccelerated to the required energy for the hadron therapy.",
+    "pdf_url": "http://arxiv.org/pdf/1505.03921v1",
+    "published": "2015-05-14"
+  },
+  "1511.07516v1": {
+    "title": "Heavy ion acceleration in the Breakout Afterburner regime",
+    "authors": [
+      "G. M. Petrov",
+      "C. McGuffey",
+      "A. G. R. Thomas",
+      "K. Krushelnick",
+      "F. N. Beg"
+    ],
+    "summary": "Theoretical study of heavy ion acceleration from an ultrathin (20 nm) gold\nfoil irradiated by sub-picosecond lasers is presented. Using two dimensional\nparticle-in-cell simulations we identified two highly efficient ion\nacceleration schemes. By varying the laser pulse duration we observed a\ntransition from Radiation Pressure Acceleration to the Breakout Afterburner\nregime akin to light ions. The underlying physics and ion acceleration regimes\nare similar to that of light ions, however, nuances of the acceleration process\nmake the acceleration of heavy ions more challenging. Two laser systems are\nstudied in detail: the Texas Petawatt Laser and the Trident laser, the former\nhaving pulse duration 180 fs, intermediate between very short femtosecond\npulses and picosecond pulses. Both laser systems generated directional gold\nions beams (~10 degrees half-angle) with fluxes in excess of 1011 ion/sr and\nnormalized energy >10 MeV/nucleon.",
+    "pdf_url": "http://arxiv.org/pdf/1511.07516v1",
+    "published": "2015-11-24"
+  },
+  "1403.7986v1": {
+    "title": "Motion of the Plasma Critical Layer During Relativistic-electron Laser Interaction with Immobile and Comoving Ion Plasma for Ion Acceleration",
+    "authors": [
+      "Aakash A. Sahai"
+    ],
+    "summary": "We analyze the motion of the plasma critical layer by two different processes\nin the relativistic-electron laser-plasma interaction regime ($a_0>1$). The\ndifferences are highlighted when the critical layer ions are stationary in\ncontrast to when they move with it. Controlling the speed of the plasma\ncritical layer in this regime is essential for creating low-$\\beta$ traveling\nacceleration structures of sufficient laser-excited potential for laser ion\naccelerators (LIA). In Relativistically Induced Transparency Acceleration\n(RITA) scheme the heavy plasma-ions are fixed and only trace-density light-ions\nare accelerated. The relativistic critical layer and the acceleration structure\nmove longitudinally forward by laser inducing transparency through apparent\nrelativistic increase in electron mass. In the Radiation Pressure Acceleration\n(RPA) scheme the whole plasma is longitudinally pushed forward under the action\nof the laser radiation pressure, possible only when plasma ions co-propagate\nwith the laser front. In RPA the acceleration structure velocity critically\ndepends upon plasma-ion mass in addition to the laser intensity and plasma\ndensity. In RITA, mass of the heavy immobile plasma-ions does not affect the\nspeed of the critical layer. Inertia of the bared immobile ions in RITA excites\nthe charge separation potential whereas RPA is not possible when ions are\nstationary.",
+    "pdf_url": "http://arxiv.org/pdf/1403.7986v1",
+    "published": "2014-03-31"
+  },
+  "1502.02546v1": {
+    "title": "Ion Acceleration by Short Chirped Laser Pulses",
+    "authors": [
+      "Jian-Xing Li",
+      "Benjamin Galow",
+      "Christoph H. Keitel",
+      "Zoltán Harman"
+    ],
+    "summary": "Direct laser acceleration of ions by short frequency-chirped laser pulses is\ninvestigated theoretically. We demonstrate that intense beams of ions with a\nkinetic energy broadening of about 1 % can be generated. The chirping of the\nlaser pulse allows the particles to gain kinetic energies of hundreds of MeVs,\nwhich is required for hadron cancer therapy, from pulses of energies of the\norder of 100 J. It is shown that few-cycle chirped pulses can accelerate ions\nmore efficiently than long ones, i.e. higher ion kinetic energies are reached\nwith the same amount of total electromagnetic pulse energy.",
+    "pdf_url": "http://arxiv.org/pdf/1502.02546v1",
+    "published": "2015-02-09"
+  },
+  "2212.12941v1": {
+    "title": "High current ionic flows via ultra-fast lasers for fusion applications",
+    "authors": [
+      "Hartmut Ruhl",
+      "Georg Korn"
+    ],
+    "summary": "In the present paper we introduce a new accelerator concept for ions. The\naccelerator is nano-structured and can consist of a range of materials. It is\ncapable of generating large ionic currents at moderate ion energies. The\nnano-structures can be tailored towards the accelerator thus being capable of\ndriving ion beams with very high efficiency. The accelerator is powered by\nlaser arrays consisting of many repetitive and efficient lasers in the $100 \\,\n\\text{J}$ range with ultra-short intense laser pulses. Combining\nnano-structures and the proposed ultra-short pulse lasers can lead to new\nlevels of spatio-temporal control and energy efficiency for fusion\napplications.",
+    "pdf_url": "http://arxiv.org/pdf/2212.12941v1",
+    "published": "2022-12-25"
+  },
+  "1511.07518v1": {
+    "title": "Heavy ion acceleration using femtosecond laser pulses",
+    "authors": [
+      "G. M. Petrov",
+      "C. McGuffey",
+      "A. G. R. Thomas",
+      "K. Krushelnick",
+      "F. N. Beg"
+    ],
+    "summary": "Theoretical study of heavy ion acceleration from ultrathin (<200 nm) gold\nfoils irradiated by a short pulse laser is presented. Using two dimensional\nparticle-in-cell simulations the time history of the laser bullet is examined\nin order to get insight into the laser energy deposition and ion acceleration\nprocess. For laser pulses with intensity , duration 32 fs, focal spot size 5\nmkm and energy 27 Joules the calculated reflection, transmission and coupling\ncoefficients from a 20 nm foil are 80 %, 5 % and 15 %, respectively. The\nconversion efficiency into gold ions is 8 %. Two highly collimated\ncounter-propagating ion beams have been identified. The forward accelerated\ngold ions have average and maximum charge-to-mass ratio of 0.25 and 0.3,\nrespectively, maximum normalized energy 25 MeV/nucleon and flux . Analytical\nmodel was used to determine a range of foil thicknesses suitable for\nacceleration of gold ions in the Radiation Pressure Acceleration regime and the\nonset of the Target Normal Sheath Acceleration regime. The numerical\nsimulations and analytical model point to at least four technical challenges\nhindering the heavy ion acceleration: low charge-to-mass ratio, limited number\nof ions amenable to acceleration, delayed acceleration and high reflectivity of\nthe plasma. Finally, a regime suitable for heavy ion acceleration has been\nidentified in an alternative approach by analyzing the energy absorption and\ndistribution among participating species and scaling of conversion efficiency,\nmaximum energy, and flux with laser intensity.",
+    "pdf_url": "http://arxiv.org/pdf/1511.07518v1",
+    "published": "2015-11-24"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "1711.00356v3": {
+    "title": "Strongly-Mismatched Regime of Nonlinear Laser-Plasma Acceleration: Optimization of Laser to Energetic Particle Efficiency",
+    "authors": [
+      "Aakash A. Sahai"
+    ],
+    "summary": "A strongly mismatched regime of self-guided nonlinear laser-plasma\nacceleration in the bubble regime is modeled for optimization of Laser to\nParticle energy efficiency with application to recently proposed laser positron\naccelerator. The strong mismatch, in contrast with the matched condition,\narises from the incident laser spot-size being much larger than that needed for\nequilibration of the laser ponderomotive and electron-ion charge-separation\nforce in the plasma bubble. This is shown to be favorable for optimization of\nlarge self-injected electron charge and ultra-low transverse emittance. The\nprominent signatures of the mismatched regime, strong optical-shock excitation\nand bubble elongation, are validated using multi-dimensional Particle-In-Cell\nsimulations. This work thus uncovers a generalized regime that is shown to have\nbeen favored by many laser-plasma acceleration experiments and opens a novel\npathway for a wide-range of future applications.",
+    "pdf_url": "http://arxiv.org/pdf/1711.00356v3",
+    "published": "2017-11-01"
+  },
+  "1512.07546v2": {
+    "title": "The generation of unexpected super-high energetic electrons at relativistic circularly polarized laser-solid interactions in the presence of large scale pre-plasmas",
+    "authors": [
+      "D. Wu",
+      "S. I. Krasheninnikov",
+      "S. X. Luan",
+      "W. Yu"
+    ],
+    "summary": "As an extension of the previous work [arXiv: 1512.02411], we have\ninvestigated the role of circularly polarized (CP) laser pulses while keeping\nother conditions the same. It is found that in the presence of large scale\npre-formed plasmas, super-high energetic electrons can be generated at\nrelativistic CP laser-solid interactions. For laser of intensity $10^{20}\\\n\\text{W}/\\text{cm}^2$ and pre-plasma scale-length $10\\ \\mu\\text{m}$, the\ncut-off energy of electron by CP laser is $120\\ \\text{MeV}$ compared with $100\\\n\\text{MeV}$ in the case of linearly polarized (LP) laser. The unexpected\nsuper-high energetic electron acceleration can also be explained by the\ntwo-stage acceleration model, {by taking into account the envelop modulation\neffects of the reflected CP laser pulse.} The underlying physics of this\nenvelop modulation is figured out, and a modified first-stage electron\nacceleration scaling law in the presence of the modulated-CP laser is also\nobtained.",
+    "pdf_url": "http://arxiv.org/pdf/1512.07546v2",
+    "published": "2015-12-23"
+  },
+  "2106.00432v1": {
+    "title": "Invertible Surrogate Models: Joint surrogate modelling and reconstruction of Laser-Wakefield Acceleration by invertible neural networks",
+    "authors": [
+      "Friedrich Bethke",
+      "Richard Pausch",
+      "Patrick Stiller",
+      "Alexander Debus",
+      "Michael Bussmann",
+      "Nico Hoffmann"
+    ],
+    "summary": "Invertible neural networks are a recent technique in machine learning\npromising neural network architectures that can be run in forward and reverse\nmode. In this paper, we will be introducing invertible surrogate models that\napproximate complex forward simulation of the physics involved in laser plasma\naccelerators: iLWFA. The bijective design of the surrogate model also provides\nall means for reconstruction of experimentally acquired diagnostics. The\nquality of our invertible laser wakefield acceleration network will be verified\non a large set of numerical LWFA simulations.",
+    "pdf_url": "http://arxiv.org/pdf/2106.00432v1",
+    "published": "2021-06-01"
+  },
+  "2405.20930v1": {
+    "title": "Direct Laser Acceleration of Bethe-Heitler positrons in laser-channel interactions",
+    "authors": [
+      "Bertrand Martinez",
+      "Robert Babjak",
+      "Marija Vranic"
+    ],
+    "summary": "Positron creation and acceleration is one of the major challenges for\nconstructing future lepton colliders. On the one hand, conventional technology\ncan provide a solution, but at a prohibitive cost and scale. On the other hand,\nalternative, reduced-scale ideas for positron beam generation could bring this\ndream closer to reality. Here we propose a novel plasma-based positron\nacceleration method using a powerful laser propagating through a dense and\nnarrow plasma channel. A large amount of electrons is injected within the\nchannel during laser propagation. This electron loading creates static fields\nin the plasma, enabling positrons to be guided transversely while they directly\ngain energy from the laser field itself. Within this context, we present a\ntheoretical model to describe how the laser injects the electrons and estimate\nthe beam-loaded effective electron density. We validate our theoretical\npredictions through Quasi-3D PIC simulations and demonstrate the robustness of\nthis guiding and direct laser acceleration process for positrons. Our approach\ncould pave the way for testing this new positron acceleration scheme at\nELI-Beamlines, showcasing unprecedentedly high average energy gain rate of a\nfew TeV/m. The fireball jet produced contains GeV-level electrons, positrons,\nand x-rays, opening the path towards potential laboratory astrophysics\nexperiments using these beams.",
+    "pdf_url": "http://arxiv.org/pdf/2405.20930v1",
+    "published": "2024-05-31"
+  },
+  "1801.06385v2": {
+    "title": "Quasi-monoenergetic Laser-Plasma Positron Accelerator using Particle-Shower Plasma-Wave interactions",
+    "authors": [
+      "Aakash A. Sahai"
+    ],
+    "summary": "An all-optical centimeter-scale laser-plasma positron accelerator is modeled\nto produce quasi-monoenergetic beams with tunable ultra-relativistic energies.\nA new principle elucidated here describes the trapping of divergent positrons\nthat are part of a laser-driven electromagnetic shower with a large energy\nspread and their acceleration into a quasi-monoenergetic positron beam in a\nlaser-driven plasma wave. Proof of this principle using analysis and\nParticle-In-Cell simulations demonstrates that, under limits defined here,\nexisting lasers can accelerate hundreds of MeV pC quasi-monoenergetic positron\nbunches. By providing an affordable alternative to kilometer-scale\nradio-frequency accelerators, this compact positron accelerator opens up new\navenues of research.",
+    "pdf_url": "http://arxiv.org/pdf/1801.06385v2",
+    "published": "2018-01-19"
+  },
+  "1208.5201v1": {
+    "title": "Optimized laser pulse profile for efficient radiation pressure acceleration of ions",
+    "authors": [
+      "S. S. Bulanov",
+      "C. B. Schroeder",
+      "E. Esarey",
+      "W. P. Leemans"
+    ],
+    "summary": "The radiation pressure acceleration regime of laser ion acceleration requires\nhigh intensity laser pulses to function efficiently. Moreover the foil should\nbe opaque for incident radiation during the interaction to ensure maximum\nmomentum transfer from the pulse to the foil, which requires proper matching of\nthe target to the laser pulse. However, in the ultrarelativistic regime, this\nleads to large acceleration distances, over which the high laser intensity for\na Gaussian laser pulse must be maintained. It is shown that proper tailoring of\nthe laser pulse profile can significantly reduce the acceleration distance,\nleading to a compact laser ion accelerator, requiring less energy to operate.",
+    "pdf_url": "http://arxiv.org/pdf/1208.5201v1",
+    "published": "2012-08-26"
+  },
+  "1507.04594v1": {
+    "title": "Accelerated Ions from a Laser Driven Z-pinch",
+    "authors": [
+      "Michael H. Helle",
+      "Daniel F. Gordon",
+      "Dmitri Kaganovich",
+      "Yu-hsin Chen",
+      "John P. Palastro",
+      "Antonio Ting"
+    ],
+    "summary": "Intense laser acceleration of ions is inherently difficult due to the\nvelocity mismatch between laser pulses moving at the speed of light and slowly\nmoving massive ions. Instead of directly accelerating the ions, current\napproaches rely on TV/m laser fields to ionize and drive out electrons. The\nions are then accelerated by the resulting electrostatic fields from charge\nseparation. Here we report experimental and numerical acceleration of ions by\nmeans of laser driven Z-pinch exiting a sharp plasma interface. This is\nachieved by first driving a plasma wakefield in the self-modulated bubble\nregime. Cold return currents are generated to maintain quasi-neutrality of the\nplasma. The opposite current repel and form an axial fast current and a\ncylindrical-shell cold return current with a large (100 MG) azithmuthal field\nin between. These conditions produce a Z-pinch that compresses the fast\nelectrons and ions on axis. If this process is terminated at a sharp plasma\ninterface, a beam of ions are then accelerated in the forward direction as the\nZ-pinch collapses. These results provide a new route towards laser-accelerated\nions as well as potential laboratory scale modeling of z-pinches in\nastrophysical events.",
+    "pdf_url": "http://arxiv.org/pdf/1507.04594v1",
+    "published": "2015-07-16"
+  },
+  "1810.11813v1": {
+    "title": "Direct observation of plasma waves and dynamics induced by laser-accelerated electron beams",
+    "authors": [
+      "M. F. Gilljohann",
+      "H. Ding",
+      "A. Döpp",
+      "J. Goetzfried",
+      "S. Schindler",
+      "G. Schilling",
+      "S. Corde",
+      "A. Debus",
+      "T. Heinemann",
+      "B. Hidding",
+      "S. M. Hooker",
+      "A. Irman",
+      "O. Kononenko",
+      "T. Kurz",
+      "A. Martinez de la Ossa",
+      "U. Schramm",
+      "S. Karsch"
+    ],
+    "summary": "Plasma wakefield acceleration (PWFA) is a novel acceleration technique with\npromising prospects for both particle colliders and light sources. However,\nPWFA research has so far been limited to a few large-scale accelerator\nfacilities world-wide. Here, we present first results on plasma wakefield\ngeneration using electron beams accelerated with a 100-TW-class Ti:Sa laser.\nDue to their ultrashort duration and high charge density, the laser-accelerated\nelectron bunches are suitable to drive plasma waves at electron densities in\nthe order of $10^{19}$ cm$^{-3}$. We capture the beam-induced plasma dynamics\nwith femtosecond resolution using few-cycle optical probing and, in addition to\nthe plasma wave itself, we observe a distinctive transverse ion motion in its\ntrail. This previously unobserved phenomenon can be explained by the\nponderomotive force of the plasma wave acting on the ions, resulting in a\nmodulation of the plasma density over many picoseconds. Due to the scaling laws\nof plasma wakefield generation, results obtained at high plasma density using\nhigh-current laser-accelerated electron beams can be readily scaled to\nlow-density systems. Laser-driven PWFA experiments can thus act as miniature\nmodels for their larger, conventional counterparts. Furthermore, our results\npave the way towards a novel generation of laser-driven PWFA, which can\npotentially provide ultra-low emittance beams within a compact setup.",
+    "pdf_url": "http://arxiv.org/pdf/1810.11813v1",
+    "published": "2018-10-28"
+  },
+  "1403.6273v1": {
+    "title": "Theory of Light Sail Acceleration by Intense Lasers: an Overview",
+    "authors": [
+      "Andrea Macchi"
+    ],
+    "summary": "A short overview of the theory of acceleration of thin foils driven by the\nradiation pressure of superintense lasers is presented. A simple criterion for\nradiation pressure dominance at intensities around $5 \\times 10^{20} \\mbox{W\ncm}^{-2}$ is given, and the possibility for fast energy gain in the\nrelativistic regime is discussed.",
+    "pdf_url": "http://arxiv.org/pdf/1403.6273v1",
+    "published": "2014-03-25"
+  },
+  "2401.06885v1": {
+    "title": "Accelerating Neural Networks for Large Language Models and Graph Processing with Silicon Photonics",
+    "authors": [
+      "Salma Afifi",
+      "Febin Sunny",
+      "Mahdi Nikdast",
+      "Sudeep Pasricha"
+    ],
+    "summary": "In the rapidly evolving landscape of artificial intelligence, large language\nmodels (LLMs) and graph processing have emerged as transformative technologies\nfor natural language processing (NLP), computer vision, and graph-structured\ndata applications. However, the complex structures of these models pose\nchallenges for acceleration on conventional electronic platforms. In this\npaper, we describe novel hardware accelerators based on silicon photonics to\naccelerate transformer neural networks that are used in LLMs and graph neural\nnetworks for graph data processing. Our analysis demonstrates that both\nhardware accelerators achieve at least 10.2x throughput improvement and 3.8x\nbetter energy efficiency over multiple state-of-the-art electronic hardware\naccelerators designed for LLMs and graph processing.",
+    "pdf_url": "http://arxiv.org/pdf/2401.06885v1",
+    "published": "2024-01-12"
+  }
+}
